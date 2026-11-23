@@ -30,6 +30,7 @@ a{color:#0066CC;text-decoration:none}a:hover{text-decoration:underline}
 .live{animation:gh-live 2s ease-in-out infinite}
 .card-lift{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
 .card-lift:hover{transform:translateY(-4px);box-shadow:0 24px 60px rgba(0,0,0,.10)}
+@media (max-width:560px){.pc-body{padding:28px 22px 26px !important}.pc-visual{min-height:0 !important;padding:36px 24px !important}.pc-visual--first{order:-1}.pc-btns a{flex:1 1 100%;justify-content:center}}
 @keyframes gh-shine{0%,100%{background-position:100% 0}50%{background-position:0 0}}
 @keyframes gh-flow{to{stroke-dashoffset:0}}
 @keyframes gh-live{0%,100%{opacity:1}50%{opacity:.35}}
@@ -75,7 +76,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main style="max-width: 1080px; margin: -48px auto 0; padding: 0 24px 120px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
 
 <article class="card-lift" aria-labelledby="p-ebe" style="background: #FFFFFF; border-radius: 28px; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); box-shadow: 0 2px 12px rgba(0,0,0,.04)">
-<div style="background: #07090D; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 40px 32px; min-height: 520px; box-sizing: border-box">
+<div class="pc-visual" style="background: #07090D; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 40px 32px; min-height: 520px; box-sizing: border-box">
 <img src="peru-ebe.svg" alt="Silueta del Perú por departamentos con los 659 locales de Educación Básica Especial marcados por tipo de servicio" style="width: 100%; max-width: 360px; height: auto">
 <ul aria-label="Leyenda" style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; font-size: 12px; color: #A1A1A6">
 <li style="display: flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3987E5"></span>CEBE</li>
@@ -85,7 +86,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </ul>
 </div>
 
-<div style="padding: 48px 48px 44px; display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
+<div class="pc-body" style="padding: 48px 48px 44px; display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
 <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap">
 <span style="display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 980px; background: #E8F7EE; color: #1A7F45; font-size: 12px; font-weight: 600">
 <span class="live" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #1A7F45"></span>En línea</span>
@@ -118,12 +119,60 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 </article>
 
+<article class="card-lift" aria-labelledby="p-abizzio" style="background: #FFFFFF; border-radius: 28px; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); box-shadow: 0 2px 12px rgba(0,0,0,.04)">
+<div class="pc-body" style="padding: 48px 48px 44px; display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
+<div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap">
+<span style="display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 980px; background: #FFF4E0; color: #8A5300; font-size: 12px; font-weight: 600">
+<span class="live" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #C77700"></span>En diseño · pre-lanzamiento</span>
+<span style="font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #6E6E73">Ecoturismo · Perú · Construcción en público</span>
+</div>
+<h2 id="p-abizzio" style="margin: 0; font-size: clamp(2rem, 3.6vw, 2.75rem); line-height: 1.05; font-weight: 700; letter-spacing: -0.035em">Abizzio Lodge</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.5; color: #424245">Un eco-lodge en el Perú que se diseña con los datos de los viajeros, no solo con intuición. Se construye en público: se muestran las ideas, se mide qué genera interés y se pregunta qué quieres encontrar.</p>
+
+<div style="display: flex; flex-direction: column; gap: 10px; margin-top: 4px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #1D1D1F">¿Dónde lo construimos? Hoy se vota:</p>
+<ul aria-label="Opciones de ubicación en votación" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 16px; background: #EEF3F6">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3B6B8A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"></path><path d="M2 19c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"></path><path d="M8 10a4 4 0 0 1 8 0"></path></svg>
+<strong style="font-size: 15px; color: #1D1D1F">Costa</strong>
+<span style="font-size: 12.5px; line-height: 1.35; color: #6E6E73">Domo de vidrio frente al mar</span>
+</li>
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 16px; background: #F1EFEA">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6B5B45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20 9 7l4 7 2-3 7 9H2Z"></path><path d="M7.5 10 9 12l1.5-2"></path></svg>
+<strong style="font-size: 15px; color: #1D1D1F">Sierra</strong>
+<span style="font-size: 12.5px; line-height: 1.35; color: #6E6E73">Madera y piedra frente a nevados</span>
+</li>
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 16px; background: #ECF2EC">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3E5C45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-6"></path><path d="M12 2 6 10h3l-4 6h14l-4-6h3L12 2Z"></path></svg>
+<strong style="font-size: 15px; color: #1D1D1F">Selva</strong>
+<span style="font-size: 12.5px; line-height: 1.35; color: #6E6E73">Cabaña tirolés en la selva</span>
+</li>
+</ul>
+<p style="margin: 0; font-size: 14px; line-height: 1.45; color: #6E6E73">Vota comentando COSTA, SIERRA o SELVA en TikTok o en la encuesta. Los primeros 100 registrados tendrán un beneficio especial en la apertura.</p>
+</div>
+
+<div class="pc-btns" style="margin-top: auto; padding-top: 12px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
+<a href="https://forms.gle/23zyJPcC2ayXyo18A" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 980px; background: #3E5C45; color: #FFFFFF; font-size: 16px; font-weight: 500; text-decoration: none">Únete a la lista de espera
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+</a>
+<a href="https://www.tiktok.com/@abizzio" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 980px; border: 1px solid #D2D2D7; color: #1D1D1F; font-size: 16px; font-weight: 500; text-decoration: none">Síguelo en TikTok · @abizzio</a>
+</div>
+<p style="margin: 0; font-size: 12px; line-height: 1.45; color: #6E6E73">Apertura estimada en aproximadamente un año. Las imágenes y videos del proyecto son renders creados con IA; el diseño final lo deciden los viajeros.</p>
+</div>
+
+<div class="pc-visual pc-visual--first" style="background: #F3F0E8; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 48px 32px; min-height: 520px; box-sizing: border-box">
+<img src="abizzio-logo.webp" alt="Logo de Abizzio Lodge: una letra A con una hoja en su interior, en degradado de verde a arena y azul" style="width: 62%; max-width: 280px; height: auto">
+<span style="font-size: 15px; font-weight: 600; letter-spacing: 0.32em; color: #3E5C45">ABIZZIO LODGE</span>
+<span style="font-size: 13px; letter-spacing: 0.08em; color: #6B6B5E; margin-top: -10px">Ecoturismo · Perú</span>
+</div>
+</article>
+
 <div style="border: 1.5px dashed #D2D2D7; border-radius: 28px; padding: 40px 48px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap">
 <div style="display: flex; flex-direction: column; gap: 6px">
 <h2 style="margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; color: #1D1D1F">Más proyectos en camino.</h2>
 <p style="margin: 0; font-size: 16px; color: #6E6E73">Este catálogo crece con cada lanzamiento.</p>
 </div>
-<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #6E6E73">02 · 03 · 04</span>
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #6E6E73">03 · 04 · 05</span>
 </div>
 </main>
 
