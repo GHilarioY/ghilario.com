@@ -30,7 +30,7 @@ a{color:#0066CC;text-decoration:none}a:hover{text-decoration:underline}
 .live{animation:gh-live 2s ease-in-out infinite}
 .card-lift{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
 .card-lift:hover{transform:translateY(-4px);box-shadow:0 24px 60px rgba(0,0,0,.10)}
-@media (max-width:560px){.pc-body{padding:28px 22px 26px !important}.pc-visual{min-height:0 !important;padding:36px 24px !important}.pc-visual--first{order:-1}.pc-btns a{flex:1 1 100%;justify-content:center}}
+@media (max-width:560px){.pc-body{padding:28px 22px 26px !important}.pc-visual{min-height:0 !important;padding:36px 24px !important}.pc-visual--first{order:-1}.pc-steps-a{}}
 @keyframes gh-shine{0%,100%{background-position:100% 0}50%{background-position:0 0}}
 @keyframes gh-flow{to{stroke-dashoffset:0}}
 @keyframes gh-live{0%,100%{opacity:1}50%{opacity:.35}}
@@ -130,7 +130,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p style="margin: 0; font-size: 18px; line-height: 1.5; color: #424245">Un eco-lodge en el Perú que se diseña con los datos de los viajeros, no solo con intuición. Se construye en público: se muestran las ideas, se mide qué genera interés y se pregunta qué quieres encontrar.</p>
 
 <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 4px">
-<p style="margin: 0; font-size: 15px; font-weight: 600; color: #1D1D1F">¿Dónde lo construimos? Hoy se vota:</p>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #1D1D1F">¿Dónde lo construimos? Tú decides entre:</p>
 <ul aria-label="Opciones de ubicación en votación" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
 <li style="display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 16px; background: #EEF3F6">
 <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3B6B8A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"></path><path d="M2 19c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2"></path><path d="M8 10a4 4 0 0 1 8 0"></path></svg>
@@ -148,16 +148,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <span style="font-size: 12.5px; line-height: 1.35; color: #6E6E73">Cabaña tirolés en la selva</span>
 </li>
 </ul>
-<p style="margin: 0; font-size: 14px; line-height: 1.45; color: #6E6E73">Vota comentando COSTA, SIERRA o SELVA en TikTok o en la encuesta. Los primeros 100 registrados tendrán un beneficio especial en la apertura.</p>
 </div>
 
-<div class="pc-btns" style="margin-top: auto; padding-top: 12px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
-<a href="https://forms.gle/23zyJPcC2ayXyo18A" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 980px; background: #3E5C45; color: #FFFFFF; font-size: 16px; font-weight: 500; text-decoration: none">Únete a la lista de espera
-<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
-</a>
-<a href="https://www.tiktok.com/@abizzio" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 980px; border: 1px solid #D2D2D7; color: #1D1D1F; font-size: 16px; font-weight: 500; text-decoration: none">Síguelo en TikTok · @abizzio</a>
-</div>
-<p style="margin: 0; font-size: 12px; line-height: 1.45; color: #6E6E73">Apertura estimada en aproximadamente un año. Las imágenes y videos del proyecto son renders creados con IA; el diseño final lo deciden los viajeros.</p>
+<ol aria-label="Cómo participar" style="list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<li style="display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap; padding: 16px; border-radius: 18px; background: #F5F5F7">
+<span aria-hidden="true" style="width: 32px; height: 32px; border-radius: 50%; background: #3E5C45; color: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; flex: none">1</span>
+<span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 16px; color: #1D1D1F">Mira los videos y vota</strong><span style="font-size: 13.5px; line-height: 1.4; color: #6E6E73">Comenta COSTA, SIERRA o SELVA en el que más te guste.</span></span>
+<div style="flex: 1 1 100%; padding-left: 46px; box-sizing: border-box"><a href="https://www.tiktok.com/@abizzio" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 980px; background: #3E5C45; color: #FFFFFF; font-size: 15px; font-weight: 500; text-decoration: none">Ver en TikTok
+<svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div>
+</li>
+<li style="display: flex; align-items: center; gap: 12px 14px; flex-wrap: wrap; padding: 16px; border-radius: 18px; background: #F5F5F7">
+<span aria-hidden="true" style="width: 32px; height: 32px; border-radius: 50%; background: #FFFFFF; border: 1.5px solid #3E5C45; color: #3E5C45; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; flex: none; box-sizing: border-box">2</span>
+<span style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 2px"><strong style="font-size: 16px; color: #1D1D1F">Únete a la lista de espera</strong><span style="font-size: 13.5px; line-height: 1.4; color: #6E6E73">Menos de 2 minutos. Los primeros 100 tendrán un beneficio especial en la apertura.</span></span>
+<div style="flex: 1 1 100%; padding-left: 46px; box-sizing: border-box"><a href="https://forms.gle/23zyJPcC2ayXyo18A" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 980px; border: 1.5px solid #3E5C45; color: #3E5C45; font-size: 15px; font-weight: 600; text-decoration: none; box-sizing: border-box">Unirme
+<svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg></a></div>
+</li>
+</ol>
+<p style="margin: auto 0 0; font-size: 12px; line-height: 1.45; color: #6E6E73">Apertura estimada en aproximadamente un año. Las imágenes y videos del proyecto son renders creados con IA; el diseño final lo deciden los viajeros.</p>
 </div>
 
 <div class="pc-visual pc-visual--first" style="background: #F3F0E8; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 48px 32px; min-height: 520px; box-sizing: border-box">
