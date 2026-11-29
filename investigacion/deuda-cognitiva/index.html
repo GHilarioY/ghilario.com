@@ -42,6 +42,7 @@ a{color:#0066CC;text-decoration:underline;text-underline-offset:2px}a:hover{colo
 .check input{accent-color:#0071E3;width:22px;height:22px;margin:0;flex:none;cursor:pointer}
 @keyframes gh-shine{0%,100%{background-position:100% 0}50%{background-position:0 0}}
 @media (prefers-reduced-motion: reduce){.glass-text{animation:none}}
+@media (max-width:620px){.menu{justify-content:flex-start !important;gap:0 13px !important;font-size:12.5px !important}.menu a:first-child{display:none !important}}@media (max-width:380px){.menu{gap:0 10px !important;font-size:12px !important}}
 </style>
 <style>html{scroll-behavior:smooth}</style>
 </head>
@@ -54,13 +55,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <!-- ============ CABECERA ============ -->
 <header style="background: #000000; color: #F5F5F7; padding-bottom: 80px">
-<nav aria-label="Principal" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; max-width: 1080px; margin: 0 auto; padding: 20px 24px; box-sizing: border-box">
+<nav aria-label="Principal" style="display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; max-width: 1080px; margin: 0 auto; padding: 20px 24px; box-sizing: border-box">
 <a href="/" aria-label="GHilario, inicio" class="glass-pill" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 980px; text-decoration: none">
 <span class="glass-text" style="font-size: 21px; font-weight: 700; letter-spacing: -0.03em">GHilario</span>
 </a>
-<div style="display: flex; gap: 28px; font-size: 13px">
-<a href="/proyectos/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Proyectos</a>
-<a href="/investigacion/" style="color: #F5F5F7; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Investigación</a>
+<div class="menu" style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 22px; font-size: 13px">
+<a href="/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Inicio</a>
+<a href="/servicios/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Servicios</a>
+<a href="/investigacion/" aria-current="page" style="color: #F5F5F7; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Investigación</a>
+<a href="/sobre-mi/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Sobre mí</a>
 <a href="/contacto/" data-cta="contacto" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Contacto</a>
 </div>
 </nav>

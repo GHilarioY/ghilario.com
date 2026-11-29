@@ -39,6 +39,8 @@ a{color:#2997FF;text-decoration:none}a:hover{color:#5AB0FF}
 @keyframes gh-breathe{0%,100%{opacity:.45}50%{opacity:1}}
 @media (max-width:760px){.split{grid-template-columns:minmax(0,1fr)}.fork{display:none}.downline{display:none}}
 @media (prefers-reduced-motion: reduce){.pulse,.core,.glass-text{animation:none}.pulse{stroke-dasharray:none;opacity:.3}.tile:hover{transform:none}}
+@media (max-width:620px){.menu{justify-content:flex-start !important;gap:0 13px !important;font-size:12.5px !important}.menu a:first-child{display:none !important}}@media (max-width:380px){.menu{gap:0 10px !important;font-size:12px !important}}
+@media (max-width:620px){.hero-copy{padding-top:292px !important}}
 </style>
 <style>html{scroll-behavior:smooth}</style>
 </head>
@@ -92,13 +94,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </g>
 </svg>
 
-<nav aria-label="Principal" style="position: relative; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; max-width: 1080px; margin: 0 auto; padding: 20px 24px; box-sizing: border-box">
+<nav aria-label="Principal" style="position: relative; display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; max-width: 1080px; margin: 0 auto; padding: 20px 24px; box-sizing: border-box">
 <a href="/" aria-label="GHilario, inicio" class="glass-pill" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 980px; text-decoration: none">
 <span class="glass-text" style="font-size: 21px; font-weight: 700; letter-spacing: -0.03em">GHilario</span>
 </a>
-<div style="display: flex; gap: 28px; font-size: 13px">
-<a href="/investigacion/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center">Investigación</a>
-<a href="/contacto/" data-cta="contacto" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center">Contacto</a>
+<div class="menu" style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 22px; font-size: 13px">
+<a href="/" aria-current="page" style="color: #F5F5F7; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Inicio</a>
+<a href="/servicios/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Servicios</a>
+<a href="/investigacion/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Investigación</a>
+<a href="/sobre-mi/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Sobre mí</a>
+<a href="/contacto/" data-cta="contacto" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Contacto</a>
 </div>
 </nav>
 
@@ -108,7 +113,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p style="margin: 0; max-width: 640px; font-size: clamp(1.1rem, 1.7vw, 1.3rem); line-height: 1.45; color: #A1A1A6; letter-spacing: -0.01em">Cotizaciones, facturas, reportes y atención por WhatsApp que se hacen solos. Más de 10 años ordenando tecnología en empresas con ITIL, COBIT y Scrum.</p>
 <div style="display: flex; gap: 14px 24px; align-items: center; justify-content: center; flex-wrap: wrap; margin-top: 8px">
 <a href="https://calendly.com/ghilarioai/30min" target="_blank" rel="noopener" data-cta="calendly" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border-radius: 980px; background: #0071E3; color: #FFFFFF; font-size: 17px; font-weight: 500; text-decoration: none">Agenda un diagnóstico de 30 minutos</a>
-<a href="https://wa.me/51935004655?text=Hola%20Gustavo,%20vi%20tu%20web%20y%20quiero%20automatizar%20un%20proceso" target="_blank" rel="noopener" data-cta="whatsapp" style="display: inline-flex; align-items: center; gap: 4px; min-height: 48px; font-size: 17px; color: #2997FF">Escríbeme por WhatsApp
+<a href="/servicios/" style="display: inline-flex; align-items: center; gap: 4px; min-height: 48px; font-size: 17px; color: #2997FF">Ver servicios
 <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>
 </a>
 </div>
