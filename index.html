@@ -101,6 +101,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="menu" style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 22px; font-size: 13px">
 <a href="/" aria-current="page" style="color: #F5F5F7; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Inicio</a>
 <a href="/servicios/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Servicios</a>
+<a href="/casos/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Casos</a>
 <a href="/investigacion/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Investigación</a>
 <a href="/sobre-mi/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Sobre mí</a>
 <a href="/contacto/" data-cta="contacto" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Contacto</a>
@@ -120,49 +121,80 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 </header>
 
-<!-- ============ LA BIFURCACIÓN: dos mundos ============ -->
-<section id="mundos" aria-label="Secciones" style="padding: 0 24px 140px">
-<div style="max-width: 1080px; margin: 0 auto">
-<svg class="fork" aria-hidden="true" viewBox="0 0 1080 120" style="width: 100%; height: auto">
-<path class="trace" d="M540 0 V40 L500 80 H306 L266 120"></path>
-<path class="trace" d="M540 0 V40 L580 80 H774 L814 120"></path>
-<path class="pulse" pathLength="1000" stroke="#2997FF" style="animation-duration: 2.6s; animation-delay: -1.5s; stroke-dasharray: 120 1880" d="M540 0 V40 L500 80 H306 L266 120"></path>
-<path class="pulse" pathLength="1000" stroke="#2997FF" style="animation-duration: 2.6s; animation-delay: -1.5s; stroke-dasharray: 120 1880" d="M540 0 V40 L580 80 H774 L814 120"></path>
-</svg>
-
-<div class="split">
-<a class="tile" href="/proyectos/" style="display: flex; flex-direction: column; justify-content: space-between; min-height: 520px; padding: 48px; box-sizing: border-box; border-radius: 28px; background: #F5F5F7; color: #1D1D1F; text-decoration: none">
-<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #6E6E73">01</span>
-<span style="display: flex; flex-direction: column; gap: 14px">
-<span style="font-size: clamp(2.75rem, 5vw, 4.25rem); line-height: 1; font-weight: 700; letter-spacing: -0.045em">Proyectos.</span>
-<span style="font-size: 19px; line-height: 1.4; color: #424245; max-width: 360px">Lo que ya funciona. Y lo que está a punto de hacerlo.</span>
-</span>
-<span style="display: flex; justify-content: space-between; align-items: center">
-<span style="font-size: 15px; color: #6E6E73">2 proyectos</span>
-<span style="width: 48px; height: 48px; border-radius: 50%; background: #1D1D1F; color: #FFFFFF; display: inline-flex; align-items: center; justify-content: center">
-<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-</span>
-</span>
-</a>
-
-<a class="tile" href="/investigacion/" style="display: flex; flex-direction: column; justify-content: space-between; min-height: 520px; padding: 48px; box-sizing: border-box; border-radius: 28px; background: #101114; border: 1px solid #1F2329; color: #F5F5F7; text-decoration: none">
-<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #86868B">02</span>
-<span style="display: flex; flex-direction: column; gap: 14px">
-<span style="font-size: clamp(2.75rem, 5vw, 4.25rem); line-height: 1; font-weight: 700; letter-spacing: -0.045em">Investigación.</span>
-<span style="font-size: 19px; line-height: 1.4; color: #A1A1A6; max-width: 360px">Las preguntas detrás de cada proyecto.</span>
-</span>
-<span style="display: flex; justify-content: space-between; align-items: center">
-<span style="font-size: 15px; color: #86868B">1 artículo</span>
-<span style="width: 48px; height: 48px; border-radius: 50%; background: #2997FF; color: #000000; display: inline-flex; align-items: center; justify-content: center">
-<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-</span>
-</span>
-</a>
+<!-- ============ QUÉ AUTOMATIZAMOS ============ -->
+<section aria-labelledby="h-auto" style="padding: 40px 24px 112px">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #2997FF">Qué automatizamos</p>
+<h2 id="h-auto" style="margin: 0; font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.05; font-weight: 700; letter-spacing: -0.04em; color: #F5F5F7">Las tareas que se repiten,<br>que se hagan solas.</h2>
 </div>
+<ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px"><li style="display: flex; flex-direction: column; gap: 12px; padding: 28px; border-radius: 24px; background: #101114; border: 1px solid #1F2329">
+<span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 14px; background: #0B1A2B; border: 1px solid #1E3A5F; display: inline-flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2997FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3L4 20Z"></path><path d="M9 10h6M9 13h4"></path></svg></span>
+<strong style="font-size: 20px; line-height: 1.25; letter-spacing: -0.015em; color: #F5F5F7">Cotizaciones desde WhatsApp</strong>
+<span style="font-size: 15.5px; line-height: 1.5; color: #A1A1A6">El cliente pide por WhatsApp y la cotización se arma con tus precios, lista para revisar y enviar.</span></li><li style="display: flex; flex-direction: column; gap: 12px; padding: 28px; border-radius: 24px; background: #101114; border: 1px solid #1F2329">
+<span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 14px; background: #0B1A2B; border: 1px solid #1E3A5F; display: inline-flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2997FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"></path><path d="M14 3v4h4"></path><path d="M10 12h5M10 15h5M10 18h3"></path></svg></span>
+<strong style="font-size: 20px; line-height: 1.25; letter-spacing: -0.015em; color: #F5F5F7">Lectura y registro de facturas</strong>
+<span style="font-size: 15.5px; line-height: 1.5; color: #A1A1A6">Las facturas que llegan al correo se leen solas y sus datos pasan a tu hoja o sistema contable.</span></li><li style="display: flex; flex-direction: column; gap: 12px; padding: 28px; border-radius: 24px; background: #101114; border: 1px solid #1F2329">
+<span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 14px; background: #0B1A2B; border: 1px solid #1E3A5F; display: inline-flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2997FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4"></path><path d="M4 20h16"></path><path d="M8 16v-4M12 16V8M16 16v-6"></path></svg></span>
+<strong style="font-size: 20px; line-height: 1.25; letter-spacing: -0.015em; color: #F5F5F7">Reportes automáticos para gerencia</strong>
+<span style="font-size: 15.5px; line-height: 1.5; color: #A1A1A6">Ventas, cobranzas o inventario consolidados cada semana, sin copiar y pegar.</span></li><li style="display: flex; flex-direction: column; gap: 12px; padding: 28px; border-radius: 24px; background: #101114; border: 1px solid #1F2329">
+<span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 14px; background: #0B1A2B; border: 1px solid #1E3A5F; display: inline-flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2997FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.6A8 8 0 1 1 21 12Z"></path><path d="M10 9.5a2 2 0 1 1 2.7 1.9c-.5.2-.7.6-.7 1.1M12 15.5v.01"></path></svg></span>
+<strong style="font-size: 20px; line-height: 1.25; letter-spacing: -0.015em; color: #F5F5F7">Respuestas a preguntas frecuentes</strong>
+<span style="font-size: 15.5px; line-height: 1.5; color: #A1A1A6">Horarios, precios, stock o estado de pedido respondidos al instante; lo complejo pasa a una persona.</span></li></ul>
+<a href="/servicios/" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-size: 17px; color: #2997FF">Ver servicios <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
 </div>
 </section>
 
-<!-- ============ CIERRE ============ -->
+<!-- ============ CÓMO TRABAJO ============ -->
+<section aria-labelledby="h-como" style="background: #F5F5F7; padding: 112px 24px">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #0066CC">Cómo trabajo</p>
+<h2 id="h-como" style="margin: 0; font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.05; font-weight: 700; letter-spacing: -0.04em; color: #1D1D1F">Primero medimos.<br>Luego automatizamos.</h2>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px"><li style="position: relative; display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 20px; background: #FFFFFF; box-shadow: 0 1px 4px rgba(0,0,0,.04)">
+<span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 50%; background: #000000; color: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; box-shadow: 0 0 0 3px #E8F1FC">1</span>
+<strong style="font-size: 18px; color: #1D1D1F">Diagnóstico</strong>
+<span style="font-size: 15px; line-height: 1.5; color: #6E6E73">Mapeamos tus procesos y estimamos las horas recuperables.</span></li><li style="position: relative; display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 20px; background: #FFFFFF; box-shadow: 0 1px 4px rgba(0,0,0,.04)">
+<span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 50%; background: #000000; color: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; box-shadow: 0 0 0 3px #E8F1FC">2</span>
+<strong style="font-size: 18px; color: #1D1D1F">Implementación</strong>
+<span style="font-size: 15px; line-height: 1.5; color: #6E6E73">Automatizamos 1 o 2 flujos con las herramientas que ya usas.</span></li><li style="position: relative; display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 20px; background: #FFFFFF; box-shadow: 0 1px 4px rgba(0,0,0,.04)">
+<span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 50%; background: #000000; color: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; box-shadow: 0 0 0 3px #E8F1FC">3</span>
+<strong style="font-size: 18px; color: #1D1D1F">Medición con indicadores</strong>
+<span style="font-size: 15px; line-height: 1.5; color: #6E6E73">Comparamos el antes y el después en horas por mes.</span></li><li style="position: relative; display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 20px; background: #FFFFFF; box-shadow: 0 1px 4px rgba(0,0,0,.04)">
+<span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 50%; background: #000000; color: #FFFFFF; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; box-shadow: 0 0 0 3px #E8F1FC">4</span>
+<strong style="font-size: 18px; color: #1D1D1F">Mejora mensual</strong>
+<span style="font-size: 15px; line-height: 1.5; color: #6E6E73">Ajustamos y sumamos una mejora cada mes.</span></li></ol>
+</div>
+</section>
+
+<!-- ============ CREDENCIALES ============ -->
+<section aria-label="Credenciales" style="background: #000000; padding: 80px 24px; border-bottom: 1px solid #1C1C1E">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
+<p style="margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; font-size: clamp(1.3rem, 2.8vw, 2rem); font-weight: 700; letter-spacing: -0.02em; color: #F5F5F7"><span>ITIL Expert</span><span aria-hidden="true" style="color: #2997FF">·</span><span>COBIT 5</span><span aria-hidden="true" style="color: #2997FF">·</span><span>Scrum Master</span><span aria-hidden="true" style="color: #2997FF">·</span><span>+10 años en proyectos TI</span></p>
+<p style="margin: 0; font-size: 17px; color: #A1A1A6">Método de gestión de servicios TI, aplicado a la IA y la automatización.</p>
+<a href="/sobre-mi/" style="display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-size: 16px; color: #2997FF">Sobre mí <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></a>
+</div>
+</section>
+
+<!-- ============ INVESTIGACIÓN ============ -->
+<section aria-labelledby="h-inv" style="background: #000000; padding: 112px 24px 112px">
+<div style="max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px 56px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #2997FF">Investigación</p>
+<h2 id="h-inv" style="margin: 0; font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.1; font-weight: 700; letter-spacing: -0.035em; color: #F5F5F7">Uso la IA con criterio: también investigo sus efectos en cómo pensamos y aprendemos.</h2>
+</div>
+<a href="/investigacion/deuda-cognitiva/" class="tile" style="display: flex; flex-direction: column; border-radius: 24px; overflow: hidden; background: #101114; border: 1px solid #1F2329; color: #F5F5F7; text-decoration: none">
+<img src="/investigacion/deuda-cognitiva/og.png" alt="" width="1200" height="630" style="width: 100%; height: auto; display: block">
+<span style="display: flex; flex-direction: column; gap: 8px; padding: 22px 24px 24px">
+<span style="font-size: 13px; color: #A1A1A6"><span style="color: #2997FF; font-weight: 600">Educación e IA</span> · Artículo · 5 min</span>
+<strong style="font-size: 20px; line-height: 1.25; letter-spacing: -0.015em">¿Quién está aprendiendo de verdad: tú o la inteligencia artificial?</strong>
+<span style="display: inline-flex; align-items: center; gap: 4px; font-size: 16px; color: #2997FF">Leer el artículo <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></span>
+</span>
+</a>
+</div>
+</section>
+
 <footer style="background: #000000; border-top: 1px solid #1C1C1E; padding: 40px 24px">
 <div style="max-width: 1080px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px 32px; font-size: 13px; color: #86868B">
 <span>© 2026 Gustavo Hilario · <span style="color: #6E6E73">Ideas en circuito.</span></span>
@@ -176,5 +208,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 
 </div>
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('[data-cta]') : null;
+    if (!a) return;
+    window.dataLayer.push({ event: 'cta_click', cta_type: a.getAttribute('data-cta'), cta_url: a.href || '' });
+  });
+  document.querySelectorAll('.ml-form').forEach(function (f) {
+    f.addEventListener('submit', function () {
+      window.dataLayer.push({ event: 'newsletter_subscribe', form_location: f.getAttribute('data-ctx') });
+      var ok = f.querySelector('.ml-ok'); setTimeout(function () { if (ok) ok.style.display = 'block'; }, 600);
+    });
+  });
+})();
+</script>
 </body>
 </html>

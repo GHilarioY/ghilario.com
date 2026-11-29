@@ -10,12 +10,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Investigación — GHilario</title>
-<meta name="description" content="Investigación de GHilario: las preguntas detrás de cada proyecto, con lo que dice la evidencia.">
+<title>Investigación sobre IA, trabajo y aprendizaje — Gustavo Hilario</title>
+<meta name="description" content="Investigo cómo la IA cambia la forma en que trabajamos y aprendemos, y lo traduzco en pautas prácticas para equipos y empresas.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Investigación — GHilario">
-<meta property="og:description" content="Las preguntas detrás de cada proyecto, con lo que dice la evidencia.">
+<meta property="og:title" content="Investigación sobre IA, trabajo y aprendizaje — Gustavo Hilario">
+<meta property="og:description" content="Investigo cómo la IA cambia la forma en que trabajamos y aprendemos, y lo traduzco en pautas prácticas.">
 <meta property="og:url" content="https://ghilario.com/investigacion/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://ghilario.com/investigacion/deuda-cognitiva/og.png">
@@ -54,6 +54,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="menu" style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 22px; font-size: 13px">
 <a href="/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Inicio</a>
 <a href="/servicios/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Servicios</a>
+<a href="/casos/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Casos</a>
 <a href="/investigacion/" aria-current="page" style="color: #F5F5F7; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Investigación</a>
 <a href="/sobre-mi/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Sobre mí</a>
 <a href="/contacto/" data-cta="contacto" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Contacto</a>
@@ -69,7 +70,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </svg>
 </div>
 <h1 style="margin: 0; font-size: clamp(3rem, 8vw, 6.5rem); line-height: 1; font-weight: 700; letter-spacing: -0.05em">Investigación.</h1>
-<p style="margin: 0; max-width: 560px; font-size: clamp(1.1rem, 1.8vw, 1.4rem); line-height: 1.4; color: #A1A1A6; letter-spacing: -0.01em">Las preguntas detrás de cada proyecto, con lo que dice la evidencia.</p>
+<p style="margin: 0; max-width: 560px; font-size: clamp(1.1rem, 1.8vw, 1.4rem); line-height: 1.4; color: #A1A1A6; letter-spacing: -0.01em">Investigo cómo la IA cambia la forma en que trabajamos y aprendemos, y lo traduzco en pautas prácticas.</p>
 </div>
 </header>
 
@@ -123,5 +124,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 </footer>
 </div>
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('[data-cta]') : null;
+    if (!a) return;
+    window.dataLayer.push({ event: 'cta_click', cta_type: a.getAttribute('data-cta'), cta_url: a.href || '' });
+  });
+  document.querySelectorAll('.ml-form').forEach(function (f) {
+    f.addEventListener('submit', function () {
+      window.dataLayer.push({ event: 'newsletter_subscribe', form_location: f.getAttribute('data-ctx') });
+      var ok = f.querySelector('.ml-ok'); setTimeout(function () { if (ok) ok.style.display = 'block'; }, 600);
+    });
+  });
+})();
+</script>
 </body>
 </html>

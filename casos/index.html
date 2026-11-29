@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5PZ3ZHZ3');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casos de automatización con IA en pymes — Gustavo Hilario</title>
+<meta name="description" content="Casos de automatización con IA en pymes de Perú: problema, solución, herramientas y horas ahorradas por mes. Además, el Mapa de Servicios EBE como proyecto personal con datos públicos.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://ghilario.com/casos/">
+
+<meta property="og:title" content="Casos de automatización con IA en pymes — Gustavo Hilario">
+<meta property="og:description" content="Casos de automatización con IA en pymes de Perú: problema, solución, herramientas y horas ahorradas por mes. Además, el Mapa de Servicios EBE como proyecto personal con datos públicos.">
+<meta property="og:url" content="https://ghilario.com/casos/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:image" content="https://ghilario.com/proyectos/mapa-ebe/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#000}
+a{color:#2997FF;text-decoration:none}a:hover{text-decoration:underline}
+.glass-pill{position:relative;background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -1px 0 rgba(255,255,255,.06),0 8px 32px rgba(0,0,0,.6),0 0 24px rgba(41,151,255,.18);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%)}
+.glass-pill:hover{border-color:rgba(255,255,255,.3);text-decoration:none}
+.glass-text{background:linear-gradient(110deg,rgba(255,255,255,.62) 0%,#FFFFFF 22%,rgba(255,255,255,.62) 38%,rgba(255,255,255,.62) 62%,#CFE6FF 80%,rgba(255,255,255,.62) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 0 rgba(255,255,255,.25)) drop-shadow(0 0 10px rgba(41,151,255,.35));animation:gh-shine 6s ease-in-out infinite}
+.signal{stroke-dasharray:60 1940;stroke-dashoffset:2000;animation:gh-flow 3.2s cubic-bezier(.55,0,.75,1) infinite;filter:drop-shadow(0 0 5px rgba(41,151,255,.9))}
+.row-link{transition:background .3s}
+.row-link:hover{background:#0B0D11;text-decoration:none}
+.row-link:hover .row-arrow{transform:translateX(4px)}
+.row-arrow{transition:transform .3s}
+@keyframes gh-shine{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+@keyframes gh-flow{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce){.glass-text,.signal{animation:none}}
+@media (max-width:620px){.menu{justify-content:flex-start !important;gap:0 13px !important;font-size:12.5px !important}.menu a:first-child{display:none !important}}@media (max-width:380px){.menu{gap:0 10px !important;font-size:12px !important}}
+</style>
+<style>@media (max-width:620px){.menu{justify-content:flex-start !important;gap:0 13px !important;font-size:12.5px !important}.menu a:first-child{display:none !important}}@media (max-width:380px){.menu{gap:0 10px !important;font-size:12px !important}}
+.orow{display:grid;grid-template-columns:minmax(150px,210px) minmax(0,1fr);gap:8px 32px;padding:18px 0;border-bottom:1px solid #E8E8ED}
+.orow dt{font-size:14px;font-weight:600;color:#6E6E73;padding-top:2px}
+.orow dd{margin:0;font-size:17px;line-height:1.55;color:#1D1D1F}
+.faq details{background:#FFFFFF;border-radius:18px;padding:0 24px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font-size:17px;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;font-weight:400;color:#0071E3;flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 20px;font-size:16px;line-height:1.55;color:#424245}
+@media (max-width:620px){.ocard{padding:28px 22px !important}.orow{grid-template-columns:minmax(0,1fr);gap:4px}}
+.live{animation:gh-live 2s ease-in-out infinite}
+.card-lift{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.card-lift:hover{transform:translateY(-4px);box-shadow:0 24px 60px rgba(0,0,0,.10)}
+@media (max-width:560px){.pc-body{padding:28px 22px 26px !important}.pc-visual{min-height:0 !important;padding:36px 24px !important}.pc-visual--first{order:-1}.hide-sm{display:none}.pc-steps-a{}}
+
+@keyframes gh-live{0%,100%{opacity:1}50%{opacity:.35}}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5PZ3ZHZ3"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div style="width: 100%; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, 'Helvetica Neue', Arial, sans-serif; color: #1D1D1F; background: #F5F5F7; -webkit-font-smoothing: antialiased"><header style="background: #000000; color: #F5F5F7; padding-bottom: 80px">
+<nav aria-label="Principal" style="display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; max-width: 1080px; margin: 0 auto; padding: 20px 24px; box-sizing: border-box">
+<a href="/" aria-label="GHilario, inicio" class="glass-pill" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 980px">
+<span class="glass-text" style="font-size: 21px; font-weight: 700; letter-spacing: -0.03em">GHilario</span>
+</a>
+<div class="menu" style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 22px; font-size: 13px">
+<a href="/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Inicio</a>
+<a href="/servicios/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Servicios</a>
+<a href="/casos/" aria-current="page" style="color: #F5F5F7; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Casos</a>
+<a href="/investigacion/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Investigación</a>
+<a href="/sobre-mi/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Sobre mí</a>
+<a href="/contacto/" data-cta="contacto" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Contacto</a>
+</div>
+</nav>
+<div style="max-width: 1080px; margin: 0 auto; padding: 64px 24px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; align-items: center; gap: 14px">
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #86868B">Casos</span>
+<svg aria-hidden="true" width="160" height="10" viewBox="0 0 160 10" style="overflow: visible">
+<path d="M0 5 H160" stroke="#1C2633" stroke-width="1.5" fill="none"></path>
+<path class="signal" pathLength="1000" d="M0 5 H160" stroke="#2997FF" stroke-width="2" stroke-linecap="round" fill="none"></path>
+<circle cx="160" cy="5" r="3.5" fill="#000" stroke="#2997FF" stroke-width="1.5"></circle>
+</svg>
+</div>
+<h1 style="margin: 0; font-size: clamp(3rem, 8vw, 6rem); line-height: 1; font-weight: 700; letter-spacing: -0.05em">Casos.</h1>
+<p style="margin: 0; max-width: 660px; font-size: clamp(1.1rem, 1.8vw, 1.4rem); line-height: 1.45; color: #A1A1A6; letter-spacing: -0.01em">Resultados medidos en horas. Cada caso muestra el problema, la solución, las herramientas y cuántas horas al mes recuperó el equipo.</p>
+
+</div>
+</header>
+<main style="max-width: 1080px; margin: 0 auto; padding: 56px 24px 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<div style="border: 1.5px dashed #D2D2D7; border-radius: 28px; padding: 40px 44px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 6px; max-width: 640px">
+<h2 style="margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; color: #1D1D1F">Primeros casos en camino.</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #6E6E73">Cada caso mostrará el problema, la solución, las herramientas y las horas ahorradas por mes, medidas antes y después.</p>
+</div>
+</div>
+<!-- PLANTILLA DE CASO (oculta hasta tener un caso real)
+<article id="caso-demo" aria-labelledby="h-demo" style="background: #FFFFFF; border-radius: 28px; padding: 44px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px; box-shadow: 0 2px 12px rgba(0,0,0,.04); border: 2px dashed #F0C36D">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<span style="display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 980px; background: #FFF4E0; color: #8A5300; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase">Caso demo · plantilla</span>
+<span style="font-size: 13px; color: #6E6E73">[Rubro] · [N.º de personas]</span>
+</div>
+<h2 id="h-demo" style="margin: 0; font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.08; font-weight: 700; letter-spacing: -0.035em">[Título del caso: qué se automatizó]</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px 40px; align-items: start">
+<dl style="margin: 0; display: flex; flex-direction: column; border-top: 1px solid #E8E8ED">
+<div class="orow"><dt>Problema</dt><dd>[Qué tarea repetitiva consumía tiempo y cuánto]</dd></div>
+<div class="orow"><dt>Solución</dt><dd>[Qué se automatizó y cómo funciona hoy]</dd></div>
+<div class="orow"><dt>Herramientas</dt><dd>[Por ejemplo: n8n, Google Workspace]</dd></div>
+</dl>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<div style="background: #000000; color: #F5F5F7; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 13px; color: #A1A1A6">Horas ahorradas por mes</span>
+<strong style="font-size: 56px; line-height: 1; letter-spacing: -0.04em; color: #2997FF">[00] h</strong>
+<span style="font-size: 13px; color: #A1A1A6">Medido con [indicador] antes y después</span>
+</div>
+<blockquote style="margin: 0; padding: 20px 22px; border-radius: 18px; background: #F5F5F7; font-size: 17px; line-height: 1.5; color: #1D1D1F">«[Testimonio del cliente, con su permiso]»<footer style="margin-top: 8px; font-size: 14px; color: #6E6E73">— [Nombre, cargo, empresa]</footer></blockquote>
+</div>
+</div>
+</article>
+-->
+<h2 style="margin: 48px 0 0; font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.1; font-weight: 700; letter-spacing: -0.03em">Proyecto personal</h2>
+<p style="margin: -12px 0 0; font-size: 17px; line-height: 1.5; color: #6E6E73; max-width: 720px">Un ejemplo de cómo convierto datos públicos en una herramienta que cualquiera puede usar. Es gratuito y no tiene fines de lucro.</p>
+<article id="mapa-ebe" class="card-lift" aria-labelledby="p-ebe" style="scroll-margin-top: 24px; background: #FFFFFF; border-radius: 28px; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); box-shadow: 0 2px 12px rgba(0,0,0,.04)">
+<div class="pc-visual" style="background: #07090D; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 40px 32px; min-height: 520px; box-sizing: border-box">
+<img src="/proyectos/peru-ebe.svg" alt="Silueta del Perú por departamentos con los 659 locales de Educación Básica Especial marcados por tipo de servicio" style="width: 100%; max-width: 360px; height: auto">
+<ul aria-label="Leyenda" style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; font-size: 12px; color: #A1A1A6">
+<li style="display: flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3987E5"></span>CEBE</li>
+<li style="display: flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #F07A45"></span>PRITE</li>
+<li style="display: flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #1BAF7A"></span>CREBE</li>
+<li style="display: flex; align-items: center; gap: 6px"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #9D93F0"></span>PANETS</li>
+</ul>
+</div>
+
+<div class="pc-body" style="padding: 48px 48px 44px; display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
+<div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap">
+<span style="display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 980px; background: #E8F7EE; color: #1A7F45; font-size: 12px; font-weight: 600">
+<span class="live" aria-hidden="true" style="width: 7px; height: 7px; border-radius: 50%; background: #1A7F45"></span>En línea</span>
+<button type="button" class="share-btn" data-url="https://ghilario.com/proyectos/mapa-ebe/" data-title="Mapa de Servicios EBE" data-text="Los 659 locales de Educación Básica Especial del Perú en un solo mapa." style="margin-left: auto; display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 0 16px; border-radius: 980px; border: 1px solid #D2D2D7; background: #FFFFFF; color: #1D1D1F; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7 8l5-5 5 5"></path><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"></path></svg><span>Compartir</span></button>
+<span style="flex: 1 1 100%; order: 2; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #6E6E73">Web · Datos abiertos · Educación</span>
+</div>
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #0066CC">Proyecto personal: de datos públicos a herramienta útil</p>
+<h2 id="p-ebe" style="margin: 0; font-size: clamp(2rem, 3.6vw, 2.75rem); line-height: 1.05; font-weight: 700; letter-spacing: -0.035em">Mapa de Servicios EBE</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.5; color: #424245">Todos los locales de Educación Básica Especial del Perú en un solo mapa interactivo. Encuentra un CEBE, PRITE, CREBE o PANETS por nombre, distrito o UGEL y explóralo sobre relieve, satélite o curvas de nivel.</p>
+
+<dl style="margin: 6px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 24px">
+<div style="display: flex; flex-direction: column-reverse; gap: 2px"><dt style="font-size: 13px; color: #6E6E73">locales</dt><dd style="margin: 0; font-size: 34px; font-weight: 700; letter-spacing: -0.03em">659</dd></div>
+<div style="display: flex; flex-direction: column-reverse; gap: 2px"><dt style="font-size: 13px; color: #6E6E73">departamentos</dt><dd style="margin: 0; font-size: 34px; font-weight: 700; letter-spacing: -0.03em">25</dd></div>
+<div style="display: flex; flex-direction: column-reverse; gap: 2px"><dt style="font-size: 13px; color: #6E6E73">UGEL y DRE</dt><dd style="margin: 0; font-size: 34px; font-weight: 700; letter-spacing: -0.03em">198</dd></div>
+<div style="display: flex; flex-direction: column-reverse; gap: 2px"><dt style="font-size: 13px; color: #6E6E73">mapas base</dt><dd style="margin: 0; font-size: 34px; font-weight: 700; letter-spacing: -0.03em">5</dd></div>
+</dl>
+
+<ul aria-label="Funciones" style="list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<li style="padding: 6px 12px; border-radius: 980px; background: #F5F5F7; font-size: 13px; color: #424245">Filtros por servicio y UGEL</li>
+<li style="padding: 6px 12px; border-radius: 980px; background: #F5F5F7; font-size: 13px; color: #424245">Relieve y satélite</li>
+<li style="padding: 6px 12px; border-radius: 980px; background: #F5F5F7; font-size: 13px; color: #424245">Búsqueda por institución</li>
+<li style="padding: 6px 12px; border-radius: 980px; background: #F5F5F7; font-size: 13px; color: #424245">Funciona en celular</li>
+</ul>
+
+<div style="margin-top: auto; padding-top: 12px; display: flex; align-items: center; gap: 20px; flex-wrap: wrap">
+<a href="https://mapaserviciosebe.ghilario.com" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 26px; border-radius: 980px; background: #0071E3; color: #FFFFFF; font-size: 17px; font-weight: 500; text-decoration: none">Abrir el mapa
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+</a>
+<span style="font-size: 14px; color: #6E6E73">mapaserviciosebe.ghilario.com</span>
+</div>
+<p style="margin: 0; font-size: 12px; color: #6E6E73">Fuente: padrón de locales EBE, datos públicos de ESCALE (corte 09/09/2026). Proyecto personal sin fines de lucro; no es un sitio oficial.</p>
+</div>
+</article>
+</main>
+
+<section aria-labelledby="h-cta" style="background: #000000; color: #F5F5F7; margin-top: 96px; padding: 96px 24px; text-align: center">
+<div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 22px">
+<h2 id="h-cta" style="margin: 0; font-size: clamp(2.2rem, 5vw, 3.5rem); line-height: 1.05; font-weight: 700; letter-spacing: -0.04em">¿Tu empresa será el próximo caso?</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #A1A1A6">Empecemos por medir cuántas horas se pueden recuperar.</p>
+<a href="https://calendly.com/ghilarioai/30min" target="_blank" rel="noopener" data-cta="calendly" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border-radius: 980px; background: #0071E3; color: #FFFFFF; font-size: 17px; font-weight: 500; text-decoration: none">Agenda un diagnóstico de 30 minutos</a>
+</div>
+</section>
+<footer style="background: #000000; border-top: 1px solid #1C1C1E; padding: 40px 24px">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px 32px; font-size: 13px; color: #86868B">
+<span>© 2026 Gustavo Hilario · <span style="color: #6E6E73">Ideas en circuito.</span></span>
+<nav aria-label="Contacto" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; font-size: 14px">
+<a href="https://wa.me/51935004655?text=Hola%20Gustavo,%20vi%20tu%20web%20y%20quiero%20automatizar%20un%20proceso" target="_blank" rel="noopener" data-cta="whatsapp" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center">WhatsApp</a>
+<a href="https://www.linkedin.com/in/gustavo-hilario" target="_blank" rel="noopener" data-cta="linkedin" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center">LinkedIn</a>
+<a href="mailto:gustavohilarioy@hotmail.com" data-cta="email" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center">gustavohilarioy@hotmail.com</a>
+<a href="/contacto/" data-cta="contacto" style="color: #2997FF; min-height: 44px; display: inline-flex; align-items: center; font-size: 15px">¿Una idea? Conectémosla →</a>
+</nav>
+</div>
+</footer>
+</div>
+<script>
+document.querySelectorAll('.share-btn').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var url = b.dataset.url, label = b.querySelector('span');
+    if (navigator.share) {
+      navigator.share({ title: b.dataset.title, text: b.dataset.text, url: url }).catch(function () {});
+      return;
+    }
+    function done() { label.textContent = '¡Enlace copiado!'; setTimeout(function () { label.textContent = 'Compartir'; }, 2500); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { window.prompt('Copia este enlace:', url); });
+    else window.prompt('Copia este enlace:', url);
+  });
+});
+</script>
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('[data-cta]') : null;
+    if (!a) return;
+    window.dataLayer.push({ event: 'cta_click', cta_type: a.getAttribute('data-cta'), cta_url: a.href || '' });
+  });
+  document.querySelectorAll('.ml-form').forEach(function (f) {
+    f.addEventListener('submit', function () {
+      window.dataLayer.push({ event: 'newsletter_subscribe', form_location: f.getAttribute('data-ctx') });
+      var ok = f.querySelector('.ml-ok'); setTimeout(function () { if (ok) ok.style.display = 'block'; }, 600);
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -62,6 +62,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="menu" style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 22px; font-size: 13px">
 <a href="/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Inicio</a>
 <a href="/servicios/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Servicios</a>
+<a href="/casos/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Casos</a>
 <a href="/investigacion/" aria-current="page" style="color: #F5F5F7; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Investigación</a>
 <a href="/sobre-mi/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Sobre mí</a>
 <a href="/contacto/" data-cta="contacto" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Contacto</a>
@@ -250,6 +251,13 @@ Descargar imagen</a>
 </ol>
 </section>
 
+<section aria-label="Siguiente paso" style="max-width: 1080px; margin: 0 auto; padding: 0 24px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+<a href="/servicios/#taller" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 28px 32px; border-radius: 24px; background: #000000; color: #F5F5F7; text-decoration: none">
+<strong style="font-size: clamp(1.2rem, 2.4vw, 1.6rem); line-height: 1.25; letter-spacing: -0.02em">¿Quieres que tu equipo use la IA así?</strong>
+<span style="display: inline-flex; align-items: center; gap: 4px; font-size: 17px; color: #2997FF">Conoce el taller <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+
+</section>
 <footer style="background: #000000; border-top: 1px solid #1C1C1E; padding: 40px 24px">
 <div style="max-width: 1080px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px 32px; font-size: 13px; color: #86868B">
 <span>© 2026 Gustavo Hilario · <span style="color: #6E6E73">Ideas en circuito.</span></span>
@@ -284,6 +292,22 @@ Descargar imagen</a>
   if (navigator.share) {
     nb.addEventListener('click', function () { navigator.share({ title: TITLE, text: TITLE, url: URL }).catch(function () {}); });
   } else { nb.style.display = 'none'; }
+})();
+</script>
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('[data-cta]') : null;
+    if (!a) return;
+    window.dataLayer.push({ event: 'cta_click', cta_type: a.getAttribute('data-cta'), cta_url: a.href || '' });
+  });
+  document.querySelectorAll('.ml-form').forEach(function (f) {
+    f.addEventListener('submit', function () {
+      window.dataLayer.push({ event: 'newsletter_subscribe', form_location: f.getAttribute('data-ctx') });
+      var ok = f.querySelector('.ml-ok'); setTimeout(function () { if (ok) ok.style.display = 'block'; }, 600);
+    });
+  });
 })();
 </script>
 </body>

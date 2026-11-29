@@ -63,6 +63,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="menu" style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 22px; font-size: 13px">
 <a href="/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Inicio</a>
 <a href="/servicios/" aria-current="page" style="color: #F5F5F7; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Servicios</a>
+<a href="/casos/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Casos</a>
 <a href="/investigacion/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Investigación</a>
 <a href="/sobre-mi/" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Sobre mí</a>
 <a href="/contacto/" data-cta="contacto" style="color: #A1A1A6; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none">Contacto</a>
@@ -175,5 +176,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 </footer>
 </div>
+<script>
+(function () {
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('[data-cta]') : null;
+    if (!a) return;
+    window.dataLayer.push({ event: 'cta_click', cta_type: a.getAttribute('data-cta'), cta_url: a.href || '' });
+  });
+  document.querySelectorAll('.ml-form').forEach(function (f) {
+    f.addEventListener('submit', function () {
+      window.dataLayer.push({ event: 'newsletter_subscribe', form_location: f.getAttribute('data-ctx') });
+      var ok = f.querySelector('.ml-ok'); setTimeout(function () { if (ok) ok.style.display = 'block'; }, 600);
+    });
+  });
+})();
+</script>
 </body>
 </html>
