@@ -98,11 +98,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section aria-labelledby="h-form" class="cf-card" style="background: #FFFFFF; border-radius: 28px; padding: 36px; box-shadow: 0 2px 12px rgba(0,0,0,.04)">
 <h2 id="h-form" style="margin: 0 0 6px; font-size: 24px; font-weight: 700; letter-spacing: -0.02em">O déjame un mensaje</h2>
 <p style="margin: 0 0 24px; font-size: 15px; line-height: 1.5; color: #6E6E73">Te responderé al correo que indiques con una primera idea de qué se puede automatizar.</p>
-<form class="cf" id="contact-form" action="https://formsubmit.co/contacto@ghilario.com" method="POST" style="display: flex; flex-direction: column; gap: 16px">
-<input type="hidden" name="_subject" value="Nuevo mensaje desde ghilario.com">
-<input type="hidden" name="_template" value="table">
-<input type="hidden" name="_next" value="https://ghilario.com/contacto/gracias/">
-<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px">
+<form class="cf" id="contact-form" action="https://api.web3forms.com/submit" method="POST" style="display: flex; flex-direction: column; gap: 16px">
+<!-- Clave pública de Web3Forms (está pensada para ir en el HTML): reemplazar PEGAR_ACCESS_KEY por la que envía web3forms.com -->
+<input type="hidden" name="access_key" value="PEGAR_ACCESS_KEY">
+<input type="hidden" name="subject" value="Nuevo mensaje desde ghilario.com">
+<input type="hidden" name="from_name" value="Web ghilario.com">
+<input type="hidden" name="redirect" value="https://ghilario.com/contacto/gracias/">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px">
 <label>Nombre<input type="text" name="nombre" autocomplete="name" required></label>
 <label>Cargo<input type="text" name="cargo" autocomplete="organization-title" required placeholder="Director, promotor…"></label>
@@ -128,6 +130,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <label>Correo<input type="email" name="email" autocomplete="email" required></label>
 <label>¿Qué tarea les quita más tiempo o dinero?<textarea name="tarea" required placeholder="Por ejemplo: cobrar pensiones atrasadas, responder consultas de padres, armar el reporte para dirección…"></textarea></label>
 <button type="submit" style="min-height: 52px; border: none; border-radius: 980px; background: #0071E3; color: #FFFFFF; font: inherit; font-size: 17px; font-weight: 600; cursor: pointer">Enviar mensaje</button>
+<p id="cf-error" role="alert" style="display: none; margin: 0; font-size: 14px; line-height: 1.5; color: #B42318">No se pudo enviar el mensaje. Escríbeme por <a href="https://wa.me/51935004655?text=Hola%20Gustavo,%20vi%20tu%20web%20y%20quiero%20conversar%20sobre%20mi%20colegio" data-cta="whatsapp" style="color: #0066CC">WhatsApp</a> o a <a href="mailto:contacto@ghilario.com" data-cta="email" style="color: #0066CC">contacto@ghilario.com</a>.</p>
 <p style="margin: 0; font-size: 12.5px; line-height: 1.5; color: #6E6E73">Uso tus datos solo para responderte. No los comparto con nadie (Ley 29733 de Protección de Datos Personales).</p>
 </form>
 </section>
@@ -145,10 +148,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 </div>
 <script>
-document.getElementById('contact-form').addEventListener('submit', function () {
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({ event: 'contact_form_submit' });
-});
+(function () {
+  var f = document.getElementById('contact-form');
+  var err = document.getElementById('cf-error');
+  var btn = f.querySelector('button[type="submit"]');
+  f.addEventListener('submit', function (e) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'contact_form_submit' });
+    if (!window.fetch || !window.FormData) return;
+    e.preventDefault();
+    err.style.display = 'none';
+    btn.disabled = true; btn.textContent = 'Enviando…';
+    fetch(f.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { if (!r.ok || d.success === false) throw new Error(d.message || r.status); }); })
+      .then(function () { window.location.href = '/contacto/gracias/'; })
+      .catch(function () { err.style.display = 'block'; btn.disabled = false; btn.textContent = 'Enviar mensaje'; });
+  });
+})();
 </script>
 <script>
 (function () {
